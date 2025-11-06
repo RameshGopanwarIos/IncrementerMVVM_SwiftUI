@@ -6,6 +6,11 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		D70140322EBCD4460051C8EC /* CounterViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D70140312EBCD40A0051C8EC /* CounterViewModel.swift */; };
+		D70140332EBCD44B0051C8EC /* Counter.swift in Sources */ = {isa = PBXBuildFile; fileRef = D70140302EBCD4040051C8EC /* Counter.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		D7013FCB2EBCAD560051C8EC /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -27,6 +32,8 @@
 		D7013FBD2EBCAD540051C8EC /* IncrementerAppMVVM.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = IncrementerAppMVVM.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		D7013FCA2EBCAD560051C8EC /* IncrementerAppMVVMTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = IncrementerAppMVVMTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		D7013FD42EBCAD560051C8EC /* IncrementerAppMVVMUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = IncrementerAppMVVMUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D70140302EBCD4040051C8EC /* Counter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Counter.swift; sourceTree = "<group>"; };
+		D70140312EBCD40A0051C8EC /* CounterViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CounterViewModel.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -75,6 +82,8 @@
 		D7013FB42EBCAD540051C8EC = {
 			isa = PBXGroup;
 			children = (
+				D701402F2EBCD3FE0051C8EC /* Models */,
+				D701402E2EBCD3F60051C8EC /* ViewModels */,
 				D7013FBF2EBCAD540051C8EC /* IncrementerAppMVVM */,
 				D7013FCD2EBCAD560051C8EC /* IncrementerAppMVVMTests */,
 				D7013FD72EBCAD560051C8EC /* IncrementerAppMVVMUITests */,
@@ -90,6 +99,22 @@
 				D7013FD42EBCAD560051C8EC /* IncrementerAppMVVMUITests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		D701402E2EBCD3F60051C8EC /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				D70140312EBCD40A0051C8EC /* CounterViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		D701402F2EBCD3FE0051C8EC /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				D70140302EBCD4040051C8EC /* Counter.swift */,
+			);
+			path = Models;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -236,6 +261,8 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				D70140332EBCD44B0051C8EC /* Counter.swift in Sources */,
+				D70140322EBCD4460051C8EC /* CounterViewModel.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

@@ -10,6 +10,7 @@ import SwiftUI
 @main
 struct IncrementerAppMVVMApp: App {
     var body: some Scene {
+        //app execution may staerts here
         WindowGroup {
             ContentView()
         }
